@@ -2,6 +2,7 @@
 
 Give your macOS Mission Control-hosted desktops custom names. The currently-active desktop name is displayed in the menu bar. Three-finger trackpad swipes between desktops display their name, centered at the top of the screen in a HUD-style overlay, for one second.
 ![Mission Control with six labeled Spaces](docs/mission-control.png)
+![Preview of full desktop space with custom labels](docs/preview1.png)
 
 ## Installation methods
 
